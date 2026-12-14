@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="220" viewBox="0 0 540 220" role="img" aria-labelledby="title description">
+<title id="title">TechNova Solutions</title><desc id="description">Laboratorio de infraestructura corporativa 7 módulos Proyecto intermodular de ASIR WINDOWS SERVER · CISCO · POSTGRESQL</desc>
+<rect x="1" y="1" width="538" height="218" rx="15" fill="#0b111a" stroke="#26384a" stroke-width="2"/>
+<path d="M22 18H86" stroke="#60e6cb" stroke-width="3" stroke-linecap="round"/>
+<text x="22" y="42" font-family="Consolas,monospace" font-size="13" fill="#60e6cb" letter-spacing="1">03 / INFRAESTRUCTURA</text>
+<text x="22" y="76" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" fill="#e7eef9">TechNova Solutions</text>
+<text x="22" y="104" font-family="Segoe UI,Arial,sans-serif" font-size="17" fill="#a2b3c9">Laboratorio de infraestructura corporativa</text>
+<rect x="22" y="122" width="496" height="52" rx="8" fill="#101b28" stroke="#26384a"/>
+<text x="35" y="155" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" fill="#60e6cb">7 módulos</text>
+<text x="190" y="153" font-family="Segoe UI,Arial,sans-serif" font-size="16" fill="#e7eef9">Proyecto intermodular de ASIR</text>
+<text x="22" y="202" font-family="Consolas,monospace" font-size="13" fill="#a2b3c9">WINDOWS SERVER · CISCO · POSTGRESQL</text>
+</svg>
